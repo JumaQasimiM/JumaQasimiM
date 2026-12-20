@@ -2,11 +2,9 @@
 
 # 👋 Hi, I'm Mohammad Juma Qasimi
 
-### 💻 Software Developer | Full-Stack Development | AI Enthusiast
+### 💻 Software Developer | Java | Spring Boot | React | TypeScript | AI
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;React+%26+TypeScript+Developer;Learning+Java+%26+Spring+Boot;Full-Stack+Development;AI+%26+Modern+Technologies" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Java+%26+Spring+Boot;React+%26+TypeScript;Full-Stack+Development;AI+%26+Modern+Technologies" alt="Typing SVG" />
 
 <p>
   <a href="https://jumaqasimi.netlify.app/">
@@ -20,120 +18,149 @@
   </a>
 </p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=jumaqasimim&color=38bdf8&style=flat-square&label=Profile+Views)
+
 </div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a Computer Science graduate and software developer passionate about building modern, scalable, and user-friendly applications.
+I'm a Computer Science graduate and software developer passionate
+about building modern, scalable, and user-friendly applications.
 
-I enjoy developing full-stack applications, designing REST APIs, working with databases, and exploring artificial intelligence.
+I have experience in web development, object-oriented programming,
+database management, REST APIs, and artificial intelligence.
 
-- 💻 Experienced in **React, TypeScript, JavaScript and Python**
-- ☕ Currently learning **Java and Spring Boot**
-- ⚙️ Interested in backend development and software architecture
-- 🗄️ Working with SQL databases and REST APIs
+- 💻 Software Developer with a background in Computer Science
+- ☕ Academic knowledge of Java and Object-Oriented Programming
+- 🌱 Currently expanding my skills in Java & Spring Boot
+- ⚛️ Building modern applications with React & TypeScript
+- ⚙️ Experienced in Python, Django & REST APIs
+- 🗄️ Working with SQL databases and authentication
 - 🤖 Interested in AI integration and intelligent applications
-- 🐳 Learning Docker, Linux and Cloud Computing
+- 🐳 Learning Docker, Linux, Cloud Computing & DevOps
 - 🇩🇪 Based in Germany
-- 🌱 Always learning and improving my software engineering skills
+- 🎯 Interested in Software Development & IT career opportunities
 
 ---
 
 ## 🛠️ Technology Stack
 
-### 🎨 Frontend Development
+### ☕ Java & Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,postgres,mysql" />
 </p>
 
-`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `Tailwind CSS`
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![OOP](https://img.shields.io/badge/OOP-2563EB?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![JPA](https://img.shields.io/badge/Spring_Data_JPA-59666C?style=flat-square)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 
-### ⚙️ Backend Development
+**Core knowledge:**
+- Java & Object-Oriented Programming (OOP)
+- Collections Framework & Generics
+- Exception Handling
+- Multithreading
+- Data Structures & Algorithms
+- Software Engineering Principles
+
+**Currently expanding:**
+- Advanced Java Programming
+- Lambda Expressions & Stream API
+- Design Patterns
+- Spring Framework & Spring Boot
+- Spring Data JPA & Hibernate
+- Spring Security & JWT
+- Maven
+- JUnit & Mockito
+
+---
+
+### ⚛️ Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,django" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,nextjs" />
 </p>
 
-`Java` `Spring Boot` `Python` `Django` `Django REST Framework`
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### 🗄️ Database
+- React Hooks & Context API
+- React Router
+- TanStack Query
+- Responsive Web Design
+- Component-based Architecture
+- REST API Integration
+- State Management
+
+---
+
+### 🐍 Python & Additional Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django" />
+</p>
+
+`Python` `Django` `Django REST Framework` `FastAPI`
+
+- RESTful API Development
+- Authentication & Authorization
+- Backend Integration
+- Database Management
+
+---
+
+### 🗄️ Databases
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres" />
 </p>
 
-`MySQL` `PostgreSQL` `SQL Server`
+`MySQL` `PostgreSQL` `SQL Server` `SQL`
 
-### 🔧 Tools & DevOps
+- Relational Database Design
+- SQL Queries
+- Database Relationships
+- CRUD Operations
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" />
-</p>
+---
 
-`Git` `GitHub` `Docker` `Linux` `Postman` `VS Code`
-
-### 🤖 Artificial Intelligence
+### 🤖 Artificial Intelligence & Computer Vision
 
 <p>
   <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
-`OpenCV` `FaceNet` `AI APIs` `LLMs` `RAG`
+`OpenCV` `FaceNet` `Computer Vision` `AI APIs` `LLMs`
+
+- Face Detection & Recognition
+- AI-powered Applications
+- AI Integration
+- Intelligent Automation
+- Exploring RAG & AI Agents
 
 ---
 
-## 🧠 Currently Learning
+### 🐳 Tools, DevOps & Cloud
 
-<details open>
-  <summary><b>☕ Java & Spring Boot</b></summary>
-  <br>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode,idea" />
+</p>
 
-- Java Fundamentals
-- Object-Oriented Programming (OOP)
-- Java Collections Framework
-- Exception Handling
-- Lambda Expressions & Streams
-- Spring Framework
-- Spring Boot
-- Spring Data JPA
-- Hibernate
-- RESTful API Development
-- Spring Security & JWT
-- Maven
-- JUnit & Mockito
+`Git` `GitHub` `Docker` `Linux` `Postman` `VS Code` `IntelliJ IDEA`
 
-</details>
-
-<details>
-  <summary><b>⚛️ Advanced React & TypeScript</b></summary>
-  <br>
-
-- Advanced TypeScript
-- React Router
-- Custom Hooks
-- Context API
-- TanStack Query
-- Recharts
-- Feature-based Architecture
-- Next.js
-
-</details>
-
-<details>
-  <summary><b>☁️ DevOps & Cloud</b></summary>
-  <br>
-
+- Version Control & Git Workflow
 - Docker & Docker Compose
-- Linux Fundamentals
-- CI/CD
+- CI/CD Fundamentals
 - GitHub Actions
 - Cloud Computing
 - Application Deployment
-
-</details>
 
 ---
 
@@ -141,11 +168,18 @@ I enjoy developing full-stack applications, designing REST APIs, working with da
 
 ### 🌆 BeyondJA — City Explorer
 
-A full-stack platform for discovering cities, places, and local content.
+A full-stack platform for discovering cities, places,
+and local content with role-based access and an
+interactive administration dashboard.
 
 **Technology Stack**
 
-`React` `TypeScript` `Vite` `Tailwind CSS` `Django REST Framework` `MySQL` `JWT`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 **Features**
 
@@ -155,8 +189,8 @@ A full-stack platform for discovering cities, places, and local content.
 - 🔎 Search & Filtering
 - 📊 Admin Dashboard
 - 📈 Data Visualization
-- 📱 Responsive Design
-- 🔗 REST API Integration
+- 📱 Responsive User Interface
+- 🔗 REST API Architecture
 
 <p>
   <a href="https://beyondja.netlify.app/">
@@ -176,7 +210,8 @@ A full-stack platform for discovering cities, places, and local content.
 
 ### 📋 DevTask — Project Management System
 
-A modern project management application for managing projects, tasks, teams, and priorities.
+A modern project management application for managing
+projects, tasks, teams, statuses and priorities.
 
 `React` `TypeScript` `Tailwind CSS` `React Router` `Recharts`
 
@@ -192,18 +227,22 @@ A modern project management application for managing projects, tasks, teams, and
 
 ### 🤖 feraiQ — Technology Company Website
 
-A modern and responsive technology company website with multilingual support.
+A modern and responsive technology company website
+with multilingual support.
 
-`React` `Vite` `Tailwind CSS` `TanStack Query` `Framer Motion` `i18n`
+`React` `Vite` `Tailwind CSS` `TanStack Query`
+`Framer Motion` `i18n`
 
-🌐 [Live Demo](https://feraiq.netlify.app/)  
+🌐 [Live Demo](https://feraiq.netlify.app/)
+
 💻 [GitHub Repository](https://github.com/JumaQasimiM/feraiQ)
 
 ---
 
 ### 🛒 OnlineMarkt — E-Commerce Platform
 
-A modern marketplace frontend with API integration and product filtering.
+A modern marketplace frontend with API integration,
+responsive design and product filtering.
 
 `React` `Tailwind CSS` `REST API` `Swiper`
 
@@ -213,14 +252,126 @@ A modern marketplace frontend with API integration and product filtering.
 
 ### 🧠 AI-Based Attendance System
 
-Bachelor's project using facial recognition technology to automate attendance management.
+Bachelor's project using facial recognition technology
+to automate attendance management.
 
 `Python` `OpenCV` `FaceNet` `Django` `MySQL`
 
 - Face Detection & Recognition
-- Automated Attendance
+- Automated Attendance Management
 - Database Integration
 - Computer Vision
+
+---
+
+## 🎓 Education
+
+**Bachelor's Degree in Computer Science**
+
+Polytechnic University of Kabul | 2017–2021
+
+**Academic focus:**
+
+- Object-Oriented Programming
+- Java Programming
+- Data Structures & Algorithms
+- Database Systems
+- Software Engineering
+- Artificial Intelligence
+- Computer Networks
+
+---
+
+## 🧠 Currently Learning
+
+<details open>
+  <summary><b>☕ Advanced Java & Spring Boot</b></summary>
+  <br>
+
+- Advanced Object-Oriented Programming
+- Generics & Collections Framework
+- Lambda Expressions & Stream API
+- Multithreading
+- Design Patterns
+- SOLID Principles
+- Spring Framework
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- Spring Security & JWT
+- Maven
+- JUnit & Mockito
+- Microservices Architecture
+
+</details>
+
+<details>
+  <summary><b>⚛️ Advanced React & TypeScript</b></summary>
+  <br>
+
+- Advanced TypeScript
+- Next.js
+- Custom Hooks
+- Context API
+- TanStack Query
+- Recharts
+- Feature-based Architecture
+- Performance Optimization
+
+</details>
+
+<details>
+  <summary><b>☁️ DevOps & Cloud Computing</b></summary>
+  <br>
+
+- Docker & Docker Compose
+- Linux
+- GitHub Actions
+- CI/CD Pipelines
+- Cloud Computing
+- Application Deployment
+
+</details>
+
+<details>
+  <summary><b>🤖 AI & Modern Applications</b></summary>
+  <br>
+
+- LLM APIs
+- AI Agents
+- RAG
+- AI Integration
+- Intelligent Automation
+
+</details>
+
+---
+
+## 🎯 2026–2027 Learning Roadmap
+
+```text
+☕ Advanced Java & OOP
+          ↓
+🏗️ Design Patterns & SOLID Principles
+          ↓
+🌱 Spring Framework & Spring Boot
+          ↓
+🔗 REST APIs & Spring Security
+          ↓
+🗄️ JPA, Hibernate & PostgreSQL
+          ↓
+⚛️ React & TypeScript
+          ↓
+🐳 Docker & Linux
+          ↓
+☁️ Cloud Computing & DevOps
+          ↓
+🏛️ Microservices Architecture
+          ↓
+🤖 AI & LLM Applications
+          ↓
+🚀 Full-Stack Software Engineering
+```
 
 ---
 
@@ -228,9 +379,9 @@ Bachelor's project using facial recognition technology to automate attendance ma
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=jumaqasimim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=jumaqasimim&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jumaqasimim&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jumaqasimim&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 
 </div>
 
@@ -240,7 +391,7 @@ Bachelor's project using facial recognition technology to automate attendance ma
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=jumaqasimim&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=jumaqasimim&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -250,35 +401,9 @@ Bachelor's project using facial recognition technology to automate attendance ma
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jumaqasimim&theme=tokyo-night&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jumaqasimim&theme=tokyo-night&hide_border=true" width="100%" />
 
 </div>
-
----
-
-## 🎯 2026–2027 Learning Roadmap
-
-```text
-☕ Java Fundamentals
-        ↓
-🏗️ Object-Oriented Programming
-        ↓
-🌱 Spring Framework & Spring Boot
-        ↓
-🔗 REST APIs & Spring Security
-        ↓
-🗄️ JPA, Hibernate & PostgreSQL
-        ↓
-⚛️ React & TypeScript
-        ↓
-🐳 Docker & Linux
-        ↓
-☁️ Cloud Computing & DevOps
-        ↓
-🤖 AI & LLM Applications
-        ↓
-🚀 Full-Stack Software Engineering
-```
 
 ---
 
@@ -288,7 +413,7 @@ I'm interested in:
 
 - 💻 Software Development
 - ☕ Java & Spring Boot Development
-- ⚛️ React & TypeScript
+- ⚛️ React & TypeScript Development
 - 🚀 Full-Stack Development
 - 🤖 Artificial Intelligence
 - 🎓 IT Ausbildung & Career Opportunities
@@ -296,24 +421,22 @@ I'm interested in:
 
 <div align="center">
 
-  <a href="https://jumaqasimi.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=netlify&logoColor=white" />
-  </a>
+<a href="https://jumaqasimi.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=netlify&logoColor=white" />
+</a>
 
-  <a href="https://www.linkedin.com/in/mohammad-qasimi">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<a href="https://www.linkedin.com/in/mohammad-qasimi">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-  <a href="mailto:juma82db@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<a href="mailto:juma82db@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-  <br><br>
+<br><br>
 
-  ![Profile Views](https://komarev.com/ghpvc/?username=jumaqasimim&color=38bdf8&style=flat-square&label=Profile+Views)
+### 💙 Build · Learn · Improve · Repeat
 
-  ### 💙 Build · Learn · Improve · Repeat
-
-  ⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my GitHub profile!
 
 </div>
