@@ -107,7 +107,7 @@ database management, REST APIs, and artificial intelligence.
   <img src="https://skillicons.dev/icons?i=python,django" />
 </p>
 
-`Python` `Django` `Django REST Framework` `FastAPI`
+`Python` `Django` `Django REST Framework` 
 
 - RESTful API Development
 - Authentication & Authorization
